@@ -1,0 +1,3 @@
+According to estimates, 80% of global data is unstructured. This data resides in social media feeds, digital photos, emails and audio files, to name a few. Unstructured data can be hard to analyze, which means businesses can fail to utilize the treasure trove of data they have access to. That's where modern business intelligence tools come in.
+
+[Link](https://www.forbes.com/sites/forbesagencycouncil/2018/12/06/the-power-of-business-intelligence-tools/#7913dda7762e)
