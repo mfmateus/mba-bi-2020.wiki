@@ -1,0 +1,5 @@
+Summary
+
+Information Systems researchers and technologists have built and investigated computerized Decision Support Systems (DSS) for approximately 40 years. This article chronicles and explores the developments related to building and deploying DSS. The journey begins with building model-driven DSS in the late 1960s, theory developments in the 1970s, and implementation of financial planning systems, spreadsheet-based DSS and Group DSS in the early and mid 1980s. Data warehouses, Executive Information Systems, OLAP and Business Intelligence evolved in the late 1980s and early 1990s. Finally, the chronicle ends with knowledge-driven DSS and the implementation of Web-based DSS beginning in the mid-1990s. The field of computerized decision support is expanding to use new technologies and to create new applications.
+
+[link](http://dssresources.com/history/dsshistory.html)
