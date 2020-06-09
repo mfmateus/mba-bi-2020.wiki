@@ -1,0 +1,6 @@
+RESUMO
+
+O cenário em que as corporações atuam atualmente estabelecem um elevado fluxo de dados exigindo das mesmas agilidade e eficácia, sendo necessário que essas informações sejam transmitidas no momento certo, da maneira certa para o usuário certo com o objetivo de obter resultados. Nessa ocasião, a criação de painéis “self-service”, com a utilização de ferramentas de Business Intelligence, trazem nitidez no olhar sobre a leitura de dados, possibilitando o
+acompanhamento e exibição de indicadores chave de performance (KPIs). Logo, todas as informações que primeiramente pareciam confusas, passam a serem entregues em gráficos, tabelas e imagens de forma simples e que possibilita a tomada de ação. Diante disto, o presente trabalho teve como objetivo a utilização de dados secundários de uma empresa produtora de sorvetes do estado do Pernambuco para criação de painéis de controle enfatizando a gama de produtos vendidos e o faturamento mensal no intervalo de seis meses com a utilização do software Power BI para, posteriormente, serem analisados em tempo real de acordo com a necessidade da organização e, assim, ganhar vantagem competitiva frente aos concorrentes.
+
+[Link](http://dspace.sti.ufcg.edu.br:8080/xmlui/handle/riufcg/11731)
